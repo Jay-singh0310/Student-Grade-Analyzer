@@ -14,11 +14,11 @@ A Python project that analyzes student grades and generates visual reports.
 - Python
 - Matplotlib
 
-## How to Run
+# How to Run
 1. Install matplotlib:
    pip install matplotlib
 2. Run the file:
    python "Grade analyzer.py"
 
-## Author
-Jay Singh | Diploma in IT | L.E. College, Morbi
+# Author
+Jay Singh 
